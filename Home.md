@@ -1,2 +1,7 @@
 Welcome to the python-check-challenge wiki!
-逐步实现常见的类库、算法、开源、测试等。
+
+记录python的常用类库
+
+利用python了解机器学习
+
+
